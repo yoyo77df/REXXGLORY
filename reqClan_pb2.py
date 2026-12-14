@@ -4,21 +4,19 @@
 # source: reqClan.proto
 # Protobuf Python Version: 6.30.0
 """Generated protocol buffer code."""
-try:
-    from google.protobuf import runtime_version as _runtime_version
-except ImportError:
-    import types as _types
-    import google.protobuf as _gpb
-    _runtime_version = _types.ModuleType('google.protobuf.runtime_version')
-    _runtime_version.ValidateProtobufRuntimeVersion = lambda *a, **kw: None
-    import sys as _sys
-    _sys.modules['google.protobuf.runtime_version'] = _runtime_version
-    _gpb.runtime_version = _runtime_version
-
 from google.protobuf import descriptor as _descriptor
 from google.protobuf import descriptor_pool as _descriptor_pool
+from google.protobuf import runtime_version as _runtime_version
 from google.protobuf import symbol_database as _symbol_database
 from google.protobuf.internal import builder as _builder
+_runtime_version.ValidateProtobufRuntimeVersion(
+    _runtime_version.Domain.PUBLIC,
+    6,
+    30,
+    0,
+    '',
+    'reqClan.proto'
+)
 # @@protoc_insertion_point(imports)
 
 _sym_db = _symbol_database.Default()
